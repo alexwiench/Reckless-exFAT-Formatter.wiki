@@ -1,0 +1,1 @@
+fdisk -A to set a bootable flag?
